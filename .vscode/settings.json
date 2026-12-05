@@ -1,6 +1,39 @@
 {
+  "python.defaultInterpreterPath": "${workspaceFolder}/.venv/bin/python",
+  "python.terminal.activateEnvironment": true,
+  "[python]": {
+    "editor.defaultFormatter": "charliermarsh.ruff",
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+      "source.fixAll": "explicit",
+      "source.organizeImports": "explicit"
+    }
+  },
+  "cSpell.words": [
+    "Brzenk",
+    "charliermarsh",
+    "debugpy",
+    "docstrings",
+    "esbenp",
+    "isort",
+    "Kolosov",
+    "mypy",
+    "Nikolas",
+    "oneline",
+    "pycache",
+    "pycodestyle",
+    "Pyflakes",
+    "pytest",
+    "pyupgrade",
+    "tamasfe",
+    "tfstate",
+    "venv"
+  ],
+  "files.associations": {
+    "*.toml": "toml"
+  },
   "editor.mouseWheelZoom": true,
-  "editor.fontSize": 13,
+  "editor.fontSize": 14,
   "editor.rulers": [
     80
   ],
@@ -8,50 +41,42 @@
   "window.zoomLevel": 0,
   "editor.fontFamily": "JetBrains Mono, Consolas, 'Courier New', monospace",
   "editor.fontLigatures": true,
-  "editor.lineHeight": 1.6,
+  "editor.lineHeight": 22,
+  "editor.fontWeight": "300",
   "editor.letterSpacing": 0.2,
+  // Format automatically when saving
+  "editor.formatOnSave": true,
+  // Format pasted code
+  "editor.formatOnPaste": true,
+  // Format selected code
+  "editor.formatOnType": false,
+  // Remove trailing whitespace
+  "files.trimTrailingWhitespace": true,
+  // Add a final newline
+  "files.insertFinalNewline": true,
+  "workbench.editor.enablePreview": false,
+  "workbench.editor.enablePreviewFromQuickOpen": false,
+  "workbench.list.openMode": "doubleClick",
   "files.autoSave": "afterDelay",
   "files.autoSaveDelay": 1000,
-  "[latex]": {
-    "editor.defaultFormatter": "James-Yu.latex-workshop",
-    "editor.formatOnSave": true
+  "[markdown]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.formatOnSave": true,
+    "editor.wordWrap": "on"
   },
-  "latex-workshop.formatting.latex": "tex-fmt",
-  "latex-workshop.latex.autoBuild.run": "never",
-  "cSpell.language": "en",
-  "cSpell.enabled": true,
-  "cSpell.words": [
-    "alertmanager",
-    "azcopy",
-    "beamer",
-    "Bertrands",
-    "Bohner",
-    "Butzer",
-    "Cereceda",
-    "certmanager",
-    "cicd",
-    "Diffie",
-    "dockerhub",
-    "Eulerian",
-    "Faulhaber",
-    "Faulhaber's",
-    "filebeat",
-    "Goldbach",
-    "howpublished",
-    "Kolosov",
-    "Mathematica",
-    "OEIS",
-    "ORCID",
-    "osds",
-    "paas",
-    "pandoc",
-    "Principia",
-    "Refactorization",
-    "Riordan",
-    "sonarcloud",
-    "tabl",
-    "vnet",
-    "Worpitzky",
-    "Zenodo"
-  ]
+  "prettier.proseWrap": "always",
+  "prettier.printWidth": 79,
+  "prettier.tabWidth": 4,
+  "[json]": {
+    "editor.defaultFormatter": "vscode.json-language-features",
+    "editor.formatOnSave": true,
+    "editor.tabSize": 4,
+    "editor.insertSpaces": true
+  },
+  "[jsonc]": {
+    "editor.defaultFormatter": "vscode.json-language-features",
+    "editor.formatOnSave": true,
+    "editor.tabSize": 4,
+    "editor.insertSpaces": true
+  }
 }
