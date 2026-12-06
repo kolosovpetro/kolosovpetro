@@ -56,9 +56,10 @@ def delete_repositories(repositories: list[str], token: str, confirm: bool) -> i
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     repositories = [
-        "PrinciplesOfModernMathWritingRus",
-        "terraform-azdo-provider-template",
-        "MATH_WORKS",
+        "ReleaseFlow",
+        "AzurePipelinesKeyVault",
+        "DatabaseFirstEntityFrameworkCore",
+        "azure-nat-gateway-for-azdo-agent",
     ]
     parser.add_argument(
         "--confirm",

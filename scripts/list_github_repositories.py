@@ -79,7 +79,7 @@ def main() -> int:
     )
     for index, repo in enumerate(repositories, start=1):
         updated = (repo.get("updated_at") or "unknown")[:10]
-        print(f'{index}. {repo["full_name"]}, last updated {updated}')
+        print(f"{index}. {repo['full_name']}, last updated {updated}")
     print(f"\n{len(repositories)} repositories", file=sys.stderr)
     return 0
 
