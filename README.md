@@ -199,6 +199,50 @@
 
 ## Automation
 
+### List GitHub repositories
+
+List the public repositories owned by `kolosovpetro`:
+
+```bash
+python3 scripts/list_github_repositories.py
+```
+
+The public listing does not require a token. To include private repositories,
+create a fine-grained personal access token and set it as `GITHUB_TOKEN`:
+
+```bash
+export GITHUB_TOKEN="github_pat_..."
+python3 scripts/list_github_repositories.py
+```
+
+Grant the token access to the repositories you want included and the **Metadata:
+read-only** repository permission. The script only reads repository metadata;
+it does not need Contents, Issues, or write permissions. A token restricted to
+selected repositories will only list private repositories in that selection.
+Classic tokens are broader: `repo` is required to see private repositories;
+avoid granting it when a fine-grained token is available. The script prints
+repository name, visibility, and URL, one per line.
+
+### Delete multiple GitHub repositories
+
+The deletion script accepts one or more repository names owned by
+`kolosovpetro`. It previews the target list by default:
+
+```bash
+python3 scripts/delete_github_repositories.py repo-one repo-two
+```
+
+To delete them, set `GITHUB_TOKEN` and pass `--confirm`:
+
+```bash
+export GITHUB_TOKEN="github_pat_..."
+python3 scripts/delete_github_repositories.py repo-one repo-two --confirm
+```
+
+For a fine-grained personal access token, grant access to each target repository
+and **Administration: read and write** permission. A classic token needs the
+`delete_repo` scope. Deletion is permanent; review the preview before confirming.
+
 - [ssh-cicd-playground](https://github.com/kolosovpetro/azdo-gha-ssh-cicd-playground) — GitHub Actions, Azure DevOps
 - [azcopy-pipelines](https://github.com/kolosovpetro/azcopy-azdo-gha-yaml-pipelines) — GitHub Actions, Azure DevOps
 

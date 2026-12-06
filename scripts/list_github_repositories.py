@@ -73,10 +73,13 @@ def main() -> int:
         print(f"Could not retrieve repositories: {error}", file=sys.stderr)
         return 1
 
-    repositories.sort(key=lambda repo: repo["name"].lower())
-    for repo in repositories:
-        visibility = "private" if repo.get("private") else "public"
-        print(f"{repo['full_name']}\t{visibility}\t{repo['html_url']}")
+    repositories.sort(
+        key=lambda repo: repo.get("updated_at") or "",
+        reverse=True,
+    )
+    for index, repo in enumerate(repositories, start=1):
+        updated = (repo.get("updated_at") or "unknown")[:10]
+        print(f'{index}. {repo["full_name"]}, last updated {updated}')
     print(f"\n{len(repositories)} repositories", file=sys.stderr)
     return 0
 
