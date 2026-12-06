@@ -34,10 +34,8 @@
 - [GitHub Actions and Azure DevOps SSH CI/CD playground](https://github.com/kolosovpetro/azdo-gha-ssh-cicd-playground)
 - [AzCopy pipelines for Azure DevOps and GitHub Actions](https://github.com/kolosovpetro/azcopy-azdo-gha-yaml-pipelines)
 - [Angular npm cache and IIS deployment pipeline](https://github.com/kolosovpetro/azure-pipelines-npm-cache-cicd-angular-iis-deploy)
-- [Azure Pipelines npm cache](https://github.com/kolosovpetro/azdo-npm-cache)
 - [Azure DevOps agent research](https://github.com/kolosovpetro/azdo-agent-research)
 - [Azure DevOps provider for Terraform](https://github.com/kolosovpetro/azdo-provider-terraform)
-- [Terraform Azure DevOps provider template](https://github.com/kolosovpetro/terraform-azdo-provider-template)
 
 ### Builds, packages, and configuration
 
@@ -55,7 +53,6 @@
 - [Blue/green deployment with Azure Load Balancer and VMs](https://github.com/kolosovpetro/blue-green-deployment-azure-load-balancer-vms-backend)
 - [Blue/green deployment with Traffic Manager and VMs](https://github.com/kolosovpetro/blue-green-deployment-traffic-manager-vms-backend)
 - [Blue/green deployment with Azure App Service](https://github.com/kolosovpetro/blue-green-deployment-azure-app-service) — GitHub Actions and Azure DevOps
-- [Angular GitHub Pages and SSH/Nginx deployment examples](https://github.com/kolosovpetro/razumovsky.me)
 
 ## Cloud Platforms and Infrastructure
 
@@ -73,7 +70,6 @@
 - [AKS private endpoint to ACR](https://github.com/kolosovpetro/aks-private-endpoint-to-acr-terraform)
 - [Azure Firewall for self-hosted Azure DevOps agents](https://github.com/kolosovpetro/azure-firewall-for-selfhosted-azdo-agent)
 - [Private SSH authentication for Azure DevOps Terraform modules](https://github.com/kolosovpetro/azdo-agent-terraform-private-module-ssh-auth)
-- [Azure NAT Gateway for Azure DevOps agents](https://github.com/kolosovpetro/azure-nat-gateway-for-azdo-agent)
 - [Azure Point-to-Site VPN](https://github.com/kolosovpetro/azure-p2s-vpn-terraform)
 
 ### Azure compute and images
@@ -99,7 +95,7 @@
 - [AKS sealed secrets example](https://github.com/kolosovpetro/aks-sealed-secrets-example)
 - [AKS ingress TLS certificates from Key Vault](https://github.com/kolosovpetro/aks-nginx-ingress-tls-certs-in-keyvault-akv2k8s)
 - [Active Directory authentication with ASP.NET Core and JWT](https://github.com/kolosovpetro/active-directory-asp-net-core-jwt-auth)
-- [Secure .NET with Azure OIDC](https://github.com/kolosovpetro/net-core-secure-azure-oidc)
+- [Secure .NET with Azure Open ID Connect](https://github.com/kolosovpetro/net-core-secure-azure-oidc)
 
 ## Containers and Kubernetes
 
@@ -110,7 +106,6 @@
 - [AKS Application Gateway ingress with TLS and Key Vault](https://github.com/kolosovpetro/aks-app-gateway-ingress-tls-akv2k8s)
 - [Kubernetes resource allocation](https://github.com/kolosovpetro/kube-resource-allocation)
 - [Helm dictionary](https://github.com/kolosovpetro/helm-dictionary)
-- [Build a Kubernetes cluster from scratch](https://github.com/kolosovpetro/manual-kubernetes-cluster-from-scratch)
 
 ## Security and Supply Chain
 
@@ -158,8 +153,6 @@
 - [Cars Island project](https://github.com/kolosovpetro/CarsIslandProject)
 - [DevOps CV](https://github.com/kolosovpetro/petro-kolosov-devops-cv)
 - [YouTube downloads](https://github.com/kolosovpetro/Youtube_Downloads)
-- [OSDS projects list](https://github.com/kolosovpetro/osds-projects)
-- [Verify encoding](https://github.com/kolosovpetro/VerifyEncoding)
 
 ---
 
