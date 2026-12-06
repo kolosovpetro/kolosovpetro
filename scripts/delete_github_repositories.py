@@ -56,10 +56,9 @@ def delete_repositories(repositories: list[str], token: str, confirm: bool) -> i
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     repositories = [
-        "azdo-storage-config-terraform-library",
-        "OnThePolynomialApproximationNew",
-        "azdo-pipelines-triggers",
-        "BinomialCoefficientsPolynomialForms",
+        "PrinciplesOfModernMathWritingRus",
+        "terraform-azdo-provider-template",
+        "MATH_WORKS",
     ]
     parser.add_argument(
         "--confirm",
