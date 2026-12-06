@@ -1,296 +1,171 @@
 # DevOps
 
 ## 📚 Table of Contents
-- [Kubernetes](#kubernetes)
-- [CI/CD](#cicd)
-  - [Build and Artifacts](#build--artifacts)
-  - [Docker](#docker)
-- [Security](#security)
-- [Azure DevOps](#azure-devops)
-- [Packer images](#packer-images)
-- [Terraform](#terraform)
-  - [terraform-template](https://github.com/kolosovpetro/terraform-template)
-  - [windows-vm](https://github.com/kolosovpetro/azure-windows-vm-terraform)
-  - [linux-vm](https://github.com/kolosovpetro/azure-linux-vm-terraform)
-- [Monitoring & Observability](#monitoring--observability)
-- [Automation](#automation)
-- [Ansible](#ansible)
-  - [ansible-dynamic-inventory-for-azure](https://github.com/kolosovpetro/ansible-dynamic-inventory-for-azure)
-  - [ansible-docker-install](https://github.com/kolosovpetro/docker-install-ansible)
-  - [ansible-fluxcd-operator-install](https://github.com/kolosovpetro/fluxcd-operator-install-ansible)
-  - [fluxcd-repository](https://github.com/kolosovpetro/fluxcd-repository)
-- [Cloudflare](#cloudflare)
-  - [cloudflare-dns-records-management-powershell](https://github.com/kolosovpetro/cloudflare-dns-records-management-powershell)
-  - [cloudflare-terraform-provider](https://github.com/kolosovpetro/cloudflare-terraform-provider)
-- Operating systems
-  - [wsl-configuration](https://github.com/kolosovpetro/wsl-configuration)
-  - [windows-workspace](https://github.com/kolosovpetro/WindowsWorkspace)
-  - [youtube-downloads](https://github.com/kolosovpetro/Youtube_Downloads)
-- [Documentation](#documentation)
-  - [LaTeX templates](#latex-templates)
-- [Other](#other)
+
+- [Delivery Engineering](#delivery-engineering)
+    - [CI/CD and pipeline design](#cicd-and-pipeline-design)
+    - [Builds, packages, and configuration](#builds-packages-and-configuration)
+    - [Release and deployment strategies](#release-and-deployment-strategies)
+- [Cloud Platforms and Infrastructure](#cloud-platforms-and-infrastructure)
+    - [Terraform and infrastructure as code](#terraform-and-infrastructure-as-code)
+    - [Azure compute and images](#azure-compute-and-images)
+    - [Networking and connectivity](#networking-and-connectivity)
+    - [Identity and secrets](#identity-and-secrets)
+- [Containers and Kubernetes](#containers-and-kubernetes)
+- [Security and Supply Chain](#security-and-supply-chain)
+- [Reliability and Observability](#reliability-and-observability)
+- [Configuration Management and Automation](#configuration-management-and-automation)
+- [DevOps Knowledge and Tools](#devops-knowledge-and-tools)
+- [Development Environments](#development-environments)
+- [Other Projects](#other-projects)
 - [Mathematics](#mathematics)
-- Python
-  - [python-setup-vscode](https://github.com/kolosovpetro/python-setup-vscode)
-  - [python-roadmap](https://github.com/kolosovpetro/python-roadmap)
-  - [python-template](https://github.com/kolosovpetro/python-template)
-  - [python-learn](https://github.com/kolosovpetro/python-learn)
 
 ---
 
-## ⭐ Core Patterns (Must Remember)
+## Delivery Engineering
+
+### CI/CD and pipeline design
+
+- [Azure Pipelines best practices](https://github.com/kolosovpetro/azure-pipelines-best-practices)
+- [Azure Pipelines templates](https://github.com/kolosovpetro/azure-pipelines-template)
+- [Azure Pipelines container resources](https://github.com/kolosovpetro/azure-pipelines-container-resources)
+- [Azure Pipelines Slack integration](https://github.com/kolosovpetro/azure-pipelines-slack-integration)
+- [Azure Pipelines variable transfer between stages and jobs](https://github.com/kolosovpetro/azdo-variable-transfer-between-stages-and-jobs)
+- [GitHub Actions and Azure DevOps SSH CI/CD playground](https://github.com/kolosovpetro/azdo-gha-ssh-cicd-playground)
+- [AzCopy pipelines for Azure DevOps and GitHub Actions](https://github.com/kolosovpetro/azcopy-azdo-gha-yaml-pipelines)
+- [Angular npm cache and IIS deployment pipeline](https://github.com/kolosovpetro/azure-pipelines-npm-cache-cicd-angular-iis-deploy)
+- [Azure Pipelines npm cache](https://github.com/kolosovpetro/azdo-npm-cache)
+- [Azure DevOps agent research](https://github.com/kolosovpetro/azdo-agent-research)
+- [Azure DevOps provider for Terraform](https://github.com/kolosovpetro/azdo-provider-terraform)
+- [Terraform Azure DevOps provider template](https://github.com/kolosovpetro/terraform-azdo-provider-template)
+
+### Builds, packages, and configuration
+
+- [Publish NuGet packages with GitHub Actions](https://github.com/kolosovpetro/gha-nuget-package-publish-github)
+- [Publish NuGet artifacts with Azure DevOps](https://github.com/kolosovpetro/azdo-nuget-artifacts)
+- [Web.config transformation library](https://github.com/kolosovpetro/WebConfigTransformCore)
+- [JSON and XML configuration transformations](https://github.com/kolosovpetro/json-xml-config-transformations)
+
+### Release and deployment strategies
+
+- [Release flow proposal](https://github.com/kolosovpetro/release-flow-proposal)
+- [Deploy legacy .NET Framework applications to IIS](https://github.com/kolosovpetro/azdo-legacy-net-framework-deployment-iis)
+- [Deploy a legacy .NET Framework Movies API](https://github.com/kolosovpetro/legacy-net-framework-movies-api-azdo-deployments)
+- [Blue/green deployment with Azure Load Balancer and VMs](https://github.com/kolosovpetro/blue-green-deployment-azure-load-balancer-vms-backend)
+- [Blue/green deployment with Traffic Manager and VMs](https://github.com/kolosovpetro/blue-green-deployment-traffic-manager-vms-backend)
+- [Blue/green deployment with Azure App Service](https://github.com/kolosovpetro/blue-green-deployment-azure-app-service) — GitHub Actions and Azure DevOps
+- [Angular GitHub Pages and SSH/Nginx deployment examples](https://github.com/kolosovpetro/razumovsky.me)
+
+## Cloud Platforms and Infrastructure
+
+### Terraform and infrastructure as code
+
+- [Terraform template](https://github.com/kolosovpetro/terraform-template)
+- [Azure Linux VM with Terraform](https://github.com/kolosovpetro/azure-linux-vm-terraform)
+- [Azure Windows VM with Terraform](https://github.com/kolosovpetro/azure-windows-vm-terraform)
+- [AKS Terraform module](https://github.com/kolosovpetro/aks-module-terraform)
+- [Cloudflare Terraform provider](https://github.com/kolosovpetro/cloudflare-terraform-provider)
+- [Terraform custom script extensions and remote execution](https://github.com/kolosovpetro/terraform-custom-script-extensions-and-remote-exec)
+- [Azure VM start/stop automation](https://github.com/kolosovpetro/azure-vm-start-stop-automation-terraform)
+- [Azure App Gateway with VM backend](https://github.com/kolosovpetro/azure-app-gateway-vm-backend-terraform)
+- [Azure App Gateway with PaaS backend](https://github.com/kolosovpetro/azure-app-gateway-paas-backend-terraform)
+- [AKS private endpoint to ACR](https://github.com/kolosovpetro/aks-private-endpoint-to-acr-terraform)
+- [Azure Firewall for self-hosted Azure DevOps agents](https://github.com/kolosovpetro/azure-firewall-for-selfhosted-azdo-agent)
+- [Private SSH authentication for Azure DevOps Terraform modules](https://github.com/kolosovpetro/azdo-agent-terraform-private-module-ssh-auth)
+- [Azure NAT Gateway for Azure DevOps agents](https://github.com/kolosovpetro/azure-nat-gateway-for-azdo-agent)
+- [Azure Point-to-Site VPN](https://github.com/kolosovpetro/azure-p2s-vpn-terraform)
+
+### Azure compute and images
+
+- [Build Windows Server images for Azure with Packer](https://github.com/kolosovpetro/packer-windows-server-images-azure)
+- [Build Linux Server images for Azure with Packer](https://github.com/kolosovpetro/packer-linux-server-images-azure)
+- [Azure Ubuntu VM deployment guide](https://github.com/kolosovpetro/azure-ubuntu-vm-deploy-guide)
+
+### Networking and connectivity
+
+- [Private AKS with a bastion in the same VNet](https://github.com/kolosovpetro/private-aks-bastion-same-vnet)
+- [Private AKS with a bastion in a peered VNet](https://github.com/kolosovpetro/private-aks-bastion-peered-vnet)
+- [Azure private endpoint, VM, and SQL Server](https://github.com/kolosovpetro/azure-private-endpoint-vm-sql-server)
+- [Azure Blob service endpoint from a VM](https://github.com/kolosovpetro/azure-service-endpoint-between-blob-and-vm)
+- [Azure to DigitalOcean site-to-site VPN](https://github.com/kolosovpetro/azure-s2s-vpn-digital-ocean)
+- [Private and public CIDR reference](https://github.com/kolosovpetro/private-public-cidr)
+- [Manage Cloudflare DNS records with PowerShell](https://github.com/kolosovpetro/cloudflare-dns-records-management-powershell)
+
+### Identity and secrets
+
+- [Azure VM managed identity, RBAC, and Key Vault](https://github.com/kolosovpetro/azure-vm-managed-identity-rbac-keyvault)
+- [AKS Key Vault integration with Secrets Store CSI](https://github.com/kolosovpetro/aks-keyvault-integration-csi)
+- [AKS sealed secrets example](https://github.com/kolosovpetro/aks-sealed-secrets-example)
+- [AKS ingress TLS certificates from Key Vault](https://github.com/kolosovpetro/aks-nginx-ingress-tls-certs-in-keyvault-akv2k8s)
+- [Active Directory authentication with ASP.NET Core and JWT](https://github.com/kolosovpetro/active-directory-asp-net-core-jwt-auth)
+- [Secure .NET with Azure OIDC](https://github.com/kolosovpetro/net-core-secure-azure-oidc)
+
+## Containers and Kubernetes
+
+- [Install Docker with Ansible](https://github.com/kolosovpetro/docker-install-ansible)
+- [FluxCD repository](https://github.com/kolosovpetro/fluxcd-repository)
+- [Install FluxCD operator with Ansible](https://github.com/kolosovpetro/fluxcd-operator-install-ansible)
+- [AKS NGINX ingress with cert-manager](https://github.com/kolosovpetro/aks-nginx-ingress-with-tls-certmanager)
+- [AKS Application Gateway ingress with TLS and Key Vault](https://github.com/kolosovpetro/aks-app-gateway-ingress-tls-akv2k8s)
+- [Kubernetes resource allocation](https://github.com/kolosovpetro/kube-resource-allocation)
+- [Helm dictionary](https://github.com/kolosovpetro/helm-dictionary)
+- [Build a Kubernetes cluster from scratch](https://github.com/kolosovpetro/manual-kubernetes-cluster-from-scratch)
+
+## Security and Supply Chain
+
+- [SonarCloud with GitHub Actions guide](https://github.com/kolosovpetro/sonarcloud-github-actions-guide)
+- [SonarCloud in Azure DevOps CI/CD](https://github.com/kolosovpetro/sonarcloud-azure-devops-cicd)
+- [Trivy CVE scanning in Azure DevOps](https://github.com/kolosovpetro/trivy-cve-scan-azure-devops-cicd)
+- [Snyk security scanning in Azure DevOps](https://github.com/kolosovpetro/snyk-security-scan-azure-devops-cicd)
+- [RSA encryption explained](https://github.com/kolosovpetro/rsa-encryption-explained)
+- OWASP ZAP pipeline example: [Azure Pipelines scan](https://github.com/kolosovpetro/movies-api-deployments-linux-iis-k8s-etc/blob/master/azure-pipelines/azdo-owasp-scan.yml)
+
+## Reliability and Observability
+
+- [Prometheus and Grafana stack](https://github.com/kolosovpetro/prometheus-grafana-stack)
+- [ELK and Filebeat integration with AKS](https://github.com/kolosovpetro/elk-filebeat-aks-integration)
 
-- [blue-green-deployment-azure-app-service](https://github.com/kolosovpetro/blue-green-deployment-azure-app-service) — blue/green, PaaS
-- [aks-nginx-ingress-with-tls-certmanager](https://github.com/kolosovpetro/aks-nginx-ingress-with-tls-certmanager) — ingress, TLS automation
-- [azure-vm-managed-identity-rbac-keyvault](https://github.com/kolosovpetro/azure-vm-managed-identity-rbac-keyvault) — identity, RBAC, KeyVault
+## Configuration Management and Automation
 
----
+- [Ansible playground](https://github.com/kolosovpetro/ansible-playground)
+- [Dynamic Azure inventory for Ansible](https://github.com/kolosovpetro/ansible-dynamic-inventory-for-azure)
 
-## Kubernetes
+## DevOps Knowledge and Tools
 
-- [aks-module-terraform](https://github.com/kolosovpetro/aks-module-terraform) — AKS, Terraform module
-- [manual-kubernetes-cluster-from-scratch](https://github.com/kolosovpetro/manual-kubernetes-cluster-from-scratch) — bare-metal learning
-- [aks-sealed-secrets-example](https://github.com/kolosovpetro/aks-sealed-secrets-example) — secrets
+- [DevOps hub](https://github.com/kolosovpetro/devops-hub)
+- [DevOps book](https://github.com/kolosovpetro/devops-book)
+- [DevOps AI skills](https://github.com/kolosovpetro/devops-ai-skills)
+- [CLI commands library](https://github.com/kolosovpetro/cli-commands-library)
+- [Training days](https://github.com/kolosovpetro/trainingdays)
 
-### Networking & Access
+### Documentation and references
 
-- [private-aks-bastion-same-vnet](https://github.com/kolosovpetro/private-aks-bastion-same-vnet)
-- [private-aks-bastion-peered-vnet](https://github.com/kolosovpetro/private-aks-bastion-peered-vnet)
+- [Docker CMD vs ENTRYPOINT](https://github.com/kolosovpetro/DevOpsBook/blob/main/markdown/docker/cmd_vs_entrypoint.md)
+- [LaTeX templates](https://github.com/kolosovpetro/github-latex-template), [Russian LaTeX template](https://github.com/kolosovpetro/latex-russian-template), [Beamer template](https://github.com/kolosovpetro/latex-beamer-template)
 
-### Ingress & TLS
+## Development Environments
 
-- [aks-app-gateway-ingress-tls-akv2k8s](https://github.com/kolosovpetro/aks-app-gateway-ingress-tls-akv2k8s)
-- [aks-nginx-ingress-tls-certs-in-keyvault-akv2k8s](https://github.com/kolosovpetro/aks-nginx-ingress-tls-certs-in-keyvault-akv2k8s)
-- [aks-nginx-ingress-with-tls-certmanager](https://github.com/kolosovpetro/aks-nginx-ingress-with-tls-certmanager)
+- [Python development setup for VS Code](https://github.com/kolosovpetro/python-setup-vscode)
+- [Python roadmap](https://github.com/kolosovpetro/python-roadmap)
+- [Python template](https://github.com/kolosovpetro/python-template)
+- [Python learning](https://github.com/kolosovpetro/python-learn)
+- [WSL configuration](https://github.com/kolosovpetro/wsl-configuration)
+- [Windows workspace](https://github.com/kolosovpetro/WindowsWorkspace)
 
-### Integrations
+## Other Projects
 
-- [aks-private-endpoint-to-acr-terraform](https://github.com/kolosovpetro/aks-private-endpoint-to-acr-terraform)
-- [aks-keyvault-integration-csi](https://github.com/kolosovpetro/aks-keyvault-integration-csi)
-
----
-
-## CI/CD
-
-### Deployment Patterns
-
-- [legacy-net-framework-deployment-iis](https://github.com/kolosovpetro/azdo-legacy-net-framework-deployment-iis)
-- [movies-api-deployments](https://github.com/kolosovpetro/movies-api-deployments-linux-iis-k8s-etc)
-
-#### SSH / Nginx (.NET)
-
-- GitHub Actions:
-  https://github.com/kolosovpetro/movies-api-deployments-linux-iis-k8s-etc/blob/master/.github/workflows/ubuntu-deploy.yml
-- Azure DevOps:
-  https://github.com/kolosovpetro/movies-api-deployments-linux-iis-k8s-etc/blob/master/azure-pipelines/azdo-webapp-nginx-deploy.yml
-
-#### Frontend
-
-- [angular-github-pages-deployment](https://github.com/kolosovpetro/razumovsky.me)
-- [angular-ssh-nginx-deployment](https://github.com/kolosovpetro/razumovsky.me)
-
-#### Blue/Green
-
-- [azure-load-balancer-vms](https://github.com/kolosovpetro/blue-green-deployment-azure-load-balancer-vms-backend)
-- [traffic-manager](https://github.com/kolosovpetro/blue-green-deployment-traffic-manager-and-vms)
-- [azure-app-service](https://github.com/kolosovpetro/blue-green-deployment-azure-app-service) — GitHub Actions, Azure DevOps
-
----
-
-### Build & Artifacts
-
-- [gha-push-nuget-artifacts-pipeline](https://github.com/kolosovpetro/gha-nuget-package-publish-github)
-- [azdo-push-nuget-artifacts-pipeline](https://github.com/kolosovpetro/azdo-nuget-artifacts)
-
-### Docker
-
-- [docker-build-cache-friendly-powershell](https://github.com/EventTriangle/EventTriangleAPI/blob/main/scripts/Build-Docker.ps1)
-- [cache-friendly-dockerfile](https://github.com/EventTriangle/EventTriangleAPI/blob/main/src/authorization/Dockerfile)
-- [gha-docker-build-push-pipeline](https://github.com/kolosovpetro/CarsIslandProject/blob/master/.github/workflows/docker-build-push-webapi.yml)
-- [azdo-docker-build-push-pipeline](https://github.com/kolosovpetro/azdo-nuget-artifacts)
-
----
-
-### Configuration Management
-
-- [json-xml-config-transformations](https://github.com/kolosovpetro/json-xml-config-transformations) — GitHub Actions, Azure DevOps
-
----
-
-### Pipeline Performance
-
-- [azdo-npm-cache-pipeline](https://github.com/kolosovpetro/azdo-npm-cache) — Azure DevOps
-
----
-
-## Security
-
-### Static Code Analysis
-
-- [sonarcloud-cicd](https://github.com/kolosovpetro/sonarcloud-azure-devops-cicd)  — Azure DevOps
-- [trivy-cicd](https://github.com/kolosovpetro/trivy-cve-scan-azure-devops-cicd)  — Azure DevOps
-- [snyk-cicd](https://github.com/kolosovpetro/snyk-security-scan-azure-devops-cicd)  — Azure DevOps
-
-### Dynamic Code Analysis
-
-- OWASP ZAP:
-  https://github.com/kolosovpetro/movies-api-deployments-linux-iis-k8s-etc/blob/master/azure-pipelines/azdo-owasp-scan.yml
-
----
-
-## Azure DevOps
-
-- [azdo-variable-transfer-between-stages-and-jobs](https://github.com/kolosovpetro/azdo-variable-transfer-between-stages-and-jobs)
-- [azdo-provider-terraform](https://github.com/kolosovpetro/azdo-provider-terraform)
-- [azdo-agent-research](https://github.com/kolosovpetro/azdo-agent-research)
-- [terraform-azdo-provider-template](https://github.com/kolosovpetro/terraform-azdo-provider-template)
-- [azdo-cicd-keyvault-integration](https://github.com/MangoInstantMessenger/MangoMessengerAPI/blob/main/build/templates/terraform-apply-stages-template.yml)
-
----
-
-## Packer images
-
-- [packer-windows-server-images-azure](https://github.com/kolosovpetro/packer-windows-server-images-azure)
-- [packer-linux-server-images-azure](https://github.com/kolosovpetro/packer-linux-server-images-azure)
-
----
-
-## Terraform
-
-- [terraform-template](https://github.com/kolosovpetro/terraform-template)
-
-### Compute
-
-- [windows-vm](https://github.com/kolosovpetro/azure-windows-vm-terraform)
-- [linux-vm](https://github.com/kolosovpetro/azure-linux-vm-terraform)
-
-### Networking
-
-- [nat-gateway](https://github.com/kolosovpetro/azure-nat-gateway-for-azdo-agent)
-- [firewall](https://github.com/kolosovpetro/azure-firewall-for-selfhosted-azdo-agent)
-
-### Azure App Gateway
-
-- [app-gateway-paas-backend](https://github.com/kolosovpetro/azure-app-gateway-paas-backend-terraform)
-- [app-gateway-vm-backend](https://github.com/kolosovpetro/azure-app-gateway-vm-backend-terraform)
-
-### VPN
-
-- [s2s-azure-digital-ocean](https://github.com/kolosovpetro/azure-s2s-vpn-digital-ocean)
-- [p2s-azure](https://github.com/kolosovpetro/azure-p2s-vpn-terraform)
-
-### Identity & Access
-
-- [managed-identity-keyvault](https://github.com/kolosovpetro/azure-vm-managed-identity-rbac-keyvault)
-- [private-tf-module-ssh-auth](https://github.com/kolosovpetro/azdo-agent-terraform-private-module-ssh-auth)
-
-### Cost Optimization
-
-- [vm-start-stop](https://github.com/kolosovpetro/azure-vm-start-stop-automation-terraform)
-
----
-
-## Monitoring & Observability
-
-- [prometheus-grafana-stack](https://github.com/kolosovpetro/prometheus-grafana-stack)
-- [elk-filebeat-aks-integration](https://github.com/kolosovpetro/elk-filebeat-aks-integration)
-
----
-
-## Automation
-
-### List GitHub repositories
-
-List the public repositories owned by `kolosovpetro`:
-
-```bash
-python3 scripts/list_github_repositories.py
-```
-
-The public listing does not require a token. To include private repositories,
-create a fine-grained personal access token and set it as `GITHUB_TOKEN`:
-
-```bash
-export GITHUB_TOKEN="github_pat_..."
-python3 scripts/list_github_repositories.py
-```
-
-Grant the token access to the repositories you want included and the **Metadata:
-read-only** repository permission. The script only reads repository metadata;
-it does not need Contents, Issues, or write permissions. A token restricted to
-selected repositories will only list private repositories in that selection.
-Classic tokens are broader: `repo` is required to see private repositories;
-avoid granting it when a fine-grained token is available. The script prints
-repository name, visibility, and URL, one per line.
-
-### Delete multiple GitHub repositories
-
-The deletion script accepts one or more repository names owned by
-`kolosovpetro`. It previews the target list by default:
-
-```bash
-python3 scripts/delete_github_repositories.py repo-one repo-two
-```
-
-To delete them, set `GITHUB_TOKEN` and pass `--confirm`:
-
-```bash
-export GITHUB_TOKEN="github_pat_..."
-python3 scripts/delete_github_repositories.py repo-one repo-two --confirm
-```
-
-For a fine-grained personal access token, grant access to each target repository
-and **Administration: read and write** permission. A classic token needs the
-`delete_repo` scope. Deletion is permanent; review the preview before confirming.
-
-- [ssh-cicd-playground](https://github.com/kolosovpetro/azdo-gha-ssh-cicd-playground) — GitHub Actions, Azure DevOps
-- [azcopy-pipelines](https://github.com/kolosovpetro/azcopy-azdo-gha-yaml-pipelines) — GitHub Actions, Azure DevOps
-
----
-
-## Ansible
-
-- [ansible-playground](https://github.com/kolosovpetro/ansible-playground)
-
----
-
-## Cloudflare
-
-- [cloudflare-dns-records-management-powershell](https://github.com/kolosovpetro/cloudflare-dns-records-management-powershell)
-
----
-
-## Documentation
-
-- [devops-book](https://github.com/kolosovpetro/devops-book)
-- [devops-hub](https://github.com/kolosovpetro/devops-hub)
-- [private-public-cidr](https://github.com/kolosovpetro/private-public-cidr)
-- [cmd-vs-entrypoint](https://github.com/kolosovpetro/DevOpsBook/blob/main/markdown/docker/cmd_vs_entrypoint.md)
-- [kube-resource-allocation](https://github.com/kolosovpetro/kube-resource-allocation)
-- [release-flow-proposal](https://github.com/kolosovpetro/release-flow-proposal)
-- [azure-pipelines-best-practices](https://github.com/kolosovpetro/azure-pipelines-best-practices)
-- [azure-ubuntu-vm-deploy-guide](https://github.com/kolosovpetro/azure-ubuntu-vm-deploy-guide)
-- [sonarcloud-github-actions-guide](https://github.com/kolosovpetro/sonarcloud-github-actions-guide)
-- [net-core-secure-azure-oidc](https://github.com/kolosovpetro/net-core-secure-azure-oidc)
-
-### LaTeX templates
-
-- [github-latex-template](https://github.com/kolosovpetro/github-latex-template)
-- [latex-russian-template](https://github.com/kolosovpetro/latex-russian-template)
-- [latex-beamer-template](https://github.com/kolosovpetro/latex-beamer-template)
-
----
-
-## Other
-
-- [osds-projects-list](https://github.com/kolosovpetro/osds-projects)
-- [verify-encoding](https://github.com/kolosovpetro/VerifyEncoding)
+- [Cars Island project](https://github.com/kolosovpetro/CarsIslandProject)
+- [DevOps CV](https://github.com/kolosovpetro/petro-kolosov-devops-cv)
+- [YouTube downloads](https://github.com/kolosovpetro/Youtube_Downloads)
+- [OSDS projects list](https://github.com/kolosovpetro/osds-projects)
+- [Verify encoding](https://github.com/kolosovpetro/VerifyEncoding)
 
 ---
 
 # Mathematics
 
 ## Sums of Powers
+
 - [Sums of Powers of Integers: A Complete Framework for Closed Formulas (Jun 4, 2026)](https://github.com/kolosovpetro/SumsOfPowersACompleteFrameworkForClosedForms)
 - [Sums of Powers via Central Finite Differences and Newton's Formula (Jan 3, 2026)](https://github.com/kolosovpetro/SumsOfPowersViaCentralFiniteDifferencesAndNewtonFormula)
 - [Sums of Powers via Backward Finite Differences and Newton's Formula (Jan 1, 2026)](https://github.com/kolosovpetro/SumsOfPowersViaBackwardFiniteDifferencesAndNewtonFormula)
