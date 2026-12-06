@@ -51,6 +51,7 @@
 - [Release flow proposal](https://github.com/kolosovpetro/release-flow-proposal)
 - [Deploy legacy .NET Framework applications to IIS](https://github.com/kolosovpetro/azdo-legacy-net-framework-deployment-iis)
 - [Deploy a legacy .NET Framework Movies API](https://github.com/kolosovpetro/legacy-net-framework-movies-api-azdo-deployments)
+- [Deploy a .NET Core Movies API](https://github.com/kolosovpetro/movies-api-deployments-linux-iis-k8s-etc)
 - [Blue/green deployment with Azure Load Balancer and VMs](https://github.com/kolosovpetro/blue-green-deployment-azure-load-balancer-vms-backend)
 - [Blue/green deployment with Traffic Manager and VMs](https://github.com/kolosovpetro/blue-green-deployment-traffic-manager-vms-backend)
 - [Blue/green deployment with Azure App Service](https://github.com/kolosovpetro/blue-green-deployment-azure-app-service) — GitHub Actions and Azure DevOps
