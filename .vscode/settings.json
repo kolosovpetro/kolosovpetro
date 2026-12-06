@@ -27,6 +27,7 @@
     "pyupgrade",
     "tamasfe",
     "tfstate",
+    "trainingdays",
     "venv"
   ],
   "files.associations": {
